@@ -1,6 +1,6 @@
 {
   "name": "pi-fast-mode",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Zero-runtime-dependency fast service-tier extension for Pi",
   "keywords": [
     "pi-extension",

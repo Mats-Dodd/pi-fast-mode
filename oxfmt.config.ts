@@ -5,7 +5,7 @@ export default defineConfig({
   semi: false,
   printWidth: 85,
   proseWrap: 'always',
-  ignorePatterns: ['CHANGELOG.md'],
+  ignorePatterns: ['CHANGELOG.md', 'dist/**'],
   sortImports: {
     newlinesBetween: false,
   },

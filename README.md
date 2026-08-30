@@ -14,7 +14,7 @@ extension does not add a large module graph to Pi startup.
 Install the pinned Git release:
 
 ```bash
-pi install git:github.com/Mats-Dodd/pi-fast-mode@v1.0.0
+pi install git:github.com/Mats-Dodd/pi-fast-mode@v1.0.1
 ```
 
 Because the source is pinned to a tag, `pi update --extensions` will not replace it.

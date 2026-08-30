@@ -7,6 +7,7 @@ export default defineConfig({
     perf: 'warn',
   },
   plugins: ['oxc', 'typescript', 'unicorn', 'import'],
+  ignorePatterns: ['dist/**'],
   rules: {
     curly: ['error', 'all'],
     'no-unused-vars': [
