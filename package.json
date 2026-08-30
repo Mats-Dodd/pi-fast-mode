@@ -1,0 +1,53 @@
+{
+  "name": "pi-fast-mode",
+  "version": "1.0.0",
+  "description": "Zero-runtime-dependency fast service-tier extension for Pi",
+  "keywords": [
+    "pi-extension",
+    "pi-package",
+    "priority",
+    "service-tier"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Mats-Dodd/pi-fast-mode.git"
+  },
+  "files": [
+    "dist",
+    "LICENSE",
+    "NOTICE.md",
+    "README.md"
+  ],
+  "type": "module",
+  "exports": {
+    ".": "./dist/index.mjs",
+    "./package.json": "./package.json"
+  },
+  "scripts": {
+    "build": "tsdown",
+    "check-types": "tsc -b",
+    "lint": "oxlint",
+    "test": "node --experimental-strip-types --test src/*.test.ts",
+    "format": "oxfmt",
+    "format:check": "oxfmt --check",
+    "ci": "npm run format:check && npm run lint && npm run check-types && npm run test && npm run build",
+    "prepack": "npm run build"
+  },
+  "devDependencies": {
+    "@earendil-works/pi-coding-agent": "0.84.4",
+    "@types/node": "22.19.19",
+    "oxfmt": "0.62.0",
+    "oxlint": "1.77.0",
+    "tsdown": "0.22.14",
+    "typescript": "5.9.3"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "pi": {
+    "extensions": [
+      "./dist/index.mjs"
+    ]
+  }
+}
